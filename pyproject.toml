@@ -1,0 +1,30 @@
+[tool.uv]
+# Seed packages are packages that are installed alongside the project's dependencies.
+# They are not considered dependencies of the project and are not included in `uv pip freeze`.
+seed = []
+
+# Exclude files from being watched for changes.
+exclude = [
+    ".git",
+    ".hg",
+    ".mypy_cache",
+    ".nox",
+    ".tox",
+    ".venv",
+    "__pypackages__",
+    "_build",
+    "buck-out",
+    "build",
+    "dist",
+    "node_modules",
+]
+
+[tool.uv.sources]
+# You can configure alternative package sources here.
+# See: https://beta.uv.rs/configuration/#tooluvsources
+# my-index = { url = "https://my-index.com/simple" }
+
+[tool.uv.dev-dependencies]
+# You can specify development-only dependencies here.
+# See: https://beta.uv.rs/configuration/#tooluvdev-dependencies
+# my-dev-package = "==1.0"
